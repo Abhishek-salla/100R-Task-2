@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Naa Songs</title>
+    <style>
+        body{
+            background-color:#f2f2f2;
+            font-family:Times New Roman;
+        }
+
+        h1{
+            text-align:center;
+            font-size:50px;
+        }
+
+        table{
+            width:90%;
+            margin:auto;
+            border-collapse:collapse;
+        }
+
+        th,td{
+            border:2px solid black;
+            text-align:center;
+            padding:10px;
+        }
+
+        .movie-name{
+            font-size:30px;
+            font-weight:bold;
+            height:80px;
+        }
+
+        .movie-name span{
+            color:red;
+        }
+
+        img{
+            width:380px;
+            height:250px;
+        }
+
+        video{
+            width:350px;
+            height:250px;
+        }
+
+        audio{
+            width:350px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Naa Songs</h1>
+
+<table>
+
+    <tr>
+        <th rowspan="2">No</th>
+        <th rowspan="2">Movie Image</th>
+        <th colspan="2">Movie Video & Audio</th>
+    </tr>
+
+    <tr>
+        <th>Movie Song Video</th>
+        <th>Movie Song Audio</th>
+    </tr>
+
+    <!-- Movie 1 -->
+    <tr>
+        <td colspan="4" class="movie-name">
+            Movie Name: <span>shyam singha roy</span>
+        </td>
+    </tr>
+
+    <tr>
+        <td>1</td>
+
+        <td>
+            <img src="./Shyam-Singha-Roy-2021.jpeg" alt="Shyam Singha Roy Movie">
+        </td>
+
+        <td>
+            <video controls>
+                <source src="./Tara shyam singha roy video song.mp4" type="video/mp4">
+            </video>
+        </td>
+
+        <td>
+            <audio controls>
+                <source src="Tara.mp3" type="audio/mp3">
+            </audio>
+        </td>
+    </tr>
+
+    <!-- Movie 2 -->
+    <tr>
+        <td colspan="4" class="movie-name">
+            Movie Name: <span>Sita Ramam</span>
+        </td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+
+        <td>
+            <img src="./Seetha ramam-poster.jpeg" alt="Sita Ramam">
+        </td>
+
+        <td>
+            <video controls>
+                <source src="sita raamam video sog.mp4" type="video/mp4">
+            </video>
+        </td>
+
+        <td>
+            <audio controls>
+                <source src="Kaanunna Kalyanam.mp3" type="audio/mpeg">
+            </audio>
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>
